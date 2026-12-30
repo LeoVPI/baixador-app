@@ -1,23 +1,22 @@
 # Baixador — página de downloads
 
-Página estática independente para hospedar em GitHub Pages. Não altera os projetos Android V1.8.1 e Windows V2.9.1.
+Página de apresentação para Android e Windows. [Acesse o site](https://leovpi.github.io/baixador-app/).
 
-## Prévia
-Abra `index.html` no navegador ou rode `python -m http.server 8000` nesta pasta.
+Os projetos dos aplicativos permanecem independentes; este repositório contém apenas a página e os arquivos de distribuição selecionados.
 
-## Publicar (GitHub Pages)
-1. Crie um repositório exclusivo, por exemplo `baixador-app`. Decida a visibilidade da página antes de publicar. Use uma conta/repositório que você administra.
-2. Adicione os arquivos desta pasta **na raiz** do repositório (inclua `.nojekyll`), sem adicionar chaves, arquivos de usuário, código-fonte dos aplicativos ou a versão Windows completa.
-3. Em Settings → Pages, selecione Deploy from a branch → main → / (root). Salve e aguarde o endereço informado pelo GitHub.
-4. Os APKs e o auxiliar já estão na pasta downloads. Não hospede o executável Windows diretamente no Git: é maior que 100 MB. Abra Releases → Draft a new release, escolha a tag `windows-v2.9.1` e anexe **Baixador-V2.9.1.exe** extraído do ZIP original.
-5. Antes da publicação, revise os requisitos de redistribuição e avisos/licenças das ferramentas incluídas no executável. Não inclua a chave de assinatura privada. Publique a Release apenas quando estiver pronta.
-6. Copie do GitHub o endereço real da Release e o link do arquivo publicado. Preencha `windowsReleaseUrl` e `windowsDownloadUrl` em `assets/releases.js`. Enquanto estiverem vazios, o site mostra "Download em preparação" em vez de um link inválido.
-7. Em releases futuras, atualize os arquivos de download, os nomes de versão, o README e os checksums.
+## Versões
+- **Android V1.8.1:** APK principal e de teste paralelo, compilação de desenvolvimento. A instalação no aparelho ainda precisa de validação.
+- **Windows V2.9.1:** [Release de avaliação](https://github.com/LeoVPI/baixador-app/releases/tag/windows-v2.9.1). Executável original x64, requer .NET Desktop Runtime 9. SHA-256 verificado na Release.
+- **Integração Wi-Fi:** auxiliar independente, requer Python 3 no PC. Use apenas em redes confiáveis.
 
-## Arquivos
-- `index.html` — página responsiva em português.
+## Publicação e manutenção
+O GitHub Pages usa a branch `main`, pasta raiz. Para alterar o site, modifique `index.html` e `assets/`. O Windows é distribuído como ativo da Release, pois o executável é maior que o limite de arquivos comuns no GitHub. Para uma nova versão, atualize os nomes e números na página, os links de release e os checksums. Não publique chaves privadas, configurações pessoais ou código-fonte dos aplicativos sem autorização.
+
+Os aplicativos devem ser utilizados somente para conteúdo próprio ou autorizado. A distribuição Windows utiliza ferramentas de terceiros; consulte as fontes e avisos das respectivas ferramentas e revise requisitos de redistribuição antes de novas versões.
+
+## Estrutura
 - `assets/` — logo aprovada, estilos, comportamento e configuração de release.
-- `downloads/` — APK principal, APK paralelo, auxiliar da integração Wi-Fi e SHA-256.
-- `tools/` — script de verificação do pacote antes de publicar.
+- `downloads/` — APKs, auxiliar Wi-Fi e SHA-256.
+- `index.html` — página responsiva em português.
 
-A versão Android é uma compilação de desenvolvimento; o teste no dispositivo está pendente. A versão Windows é preservada. A página não afirma que existe uma Release que ainda não foi criada.
+Abra o index.html no navegador ou sirva a pasta com `python -m http.server 8000`.

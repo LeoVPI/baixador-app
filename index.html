@@ -7,9 +7,9 @@
 <meta name="description" content="Baixador: gerencie seus áudios autorizados, edite faixas e organize sua biblioteca no Android e Windows.">
 <title>Baixador — Descubra seu som</title>
 <link rel="icon" href="assets/logo.png" type="image/png">
-<link rel="stylesheet" href="assets/style.css">
-<script src="assets/releases.js" defer></script>
-<script src="assets/app.js" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=2">
+<script src="assets/releases.js?v=2" defer></script>
+<script src="assets/app.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip" href="#principal">Ir para conteúdo</a>
@@ -58,9 +58,9 @@
       <h3>Windows</h3><p class="platform-description">Controle completo para sua coleção.</p>
       <div class="specs"><span>Windows x64</span><span>.NET Desktop Runtime 9</span></div>
       <ul class="checks"><li>Editor com forma de onda e ajustes</li><li>Equalizador, crossfade e reforço de graves</li><li>Biblioteca inteligente e atalhos globais</li><li>Formatos MP3, M4A, WAV e FLAC</li></ul>
-      <a id="windows-download" class="button secondary full" href="#windows-status" aria-disabled="true"><span aria-hidden="true">↓</span> <span id="windows-button-label">Download em preparação</span></a>
-      <a class="subdownload" id="windows-releases" href="#windows-status" hidden>Ver versão no GitHub <span aria-hidden="true">→</span></a>
-      <p class="notice" id="windows-status" role="status">O executável Windows V2.9.1 será disponibilizado na Release do GitHub. O arquivo ainda não foi publicado.</p>
+      <a id="windows-download" class="button secondary full" href="https://github.com/LeoVPI/baixador-app/releases/download/windows-v2.9.1/Baixador-V2.9.1.exe"><span aria-hidden="true">↓</span> <span id="windows-button-label">Baixar Windows V2.9.1</span></a>
+      <a class="subdownload" id="windows-releases" href="https://github.com/LeoVPI/baixador-app/releases/tag/windows-v2.9.1">Ver versão no GitHub <span aria-hidden="true">→</span></a>
+      <p class="notice" id="windows-status" role="status">Executável Windows x64 · 241 MiB. Distribuição de avaliação disponível na Release do GitHub.</p>
     </article>
   </div>
 </section>
@@ -84,7 +84,7 @@
   <div class="faq-list">
     <details><summary>Como instalar no Android?</summary><p>Baixe o APK principal, abra-o no seu celular e autorize a instalação pelo aplicativo de origem se o Android solicitar. Faça backup antes de atualizar. O APK paralelo usa dados separados. A versão 1.0 tem assinatura diferente e não pode ser atualizada diretamente para o APK principal 1.8.1.</p></details>
     <details><summary>O aplicativo Android baixa links de qualquer site?</summary><p>A versão Android aceita links HTTPS diretos para arquivos de áudio autorizados. Não extrai áudio de páginas do YouTube, não contorna DRM e não baixa playlists online. Os formatos disponíveis são Original, WAV e M4A.</p></details>
-    <details><summary>Como utilizar a versão Windows?</summary><p>Baixe o executável após sua publicação na Release e execute-o em uma pasta própria. Instale o .NET Desktop Runtime 9 x64 se necessário. Recursos de extração de fontes autorizadas podem exigir Node.js. O Windows tem editor e formatos adicionais em relação ao Android.</p></details>
+    <details><summary>Como utilizar a versão Windows?</summary><p>Baixe o executável na Release e execute-o em uma pasta própria. Instale o .NET Desktop Runtime 9 x64 se necessário. Recursos de extração de fontes autorizadas podem exigir Node.js. O Windows tem editor e formatos adicionais em relação ao Android.</p></details>
     <details><summary>Como funciona a integração Wi-Fi?</summary><p>Extraia o auxiliar ZIP no computador, inicie o servidor pelo arquivo Iniciar-Sync.cmd, selecione uma pasta de áudios e use o endereço LAN e token exibidos no aplicativo Android. A transferência é local, sem criptografia de transporte; encerre o servidor depois de usar e não exponha a porta à internet.</p></details>
     <details><summary>Meus arquivos originais são alterados?</summary><p>O editor preserva o original e salva os resultados em novos arquivos. A detecção de duplicatas sinaliza correspondências, sem excluir automaticamente. Mantenha backups de seus arquivos e da biblioteca.</p></details>
   </div>
