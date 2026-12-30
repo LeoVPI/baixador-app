@@ -1,0 +1,7 @@
+*.exe
+*.msi
+*.keystore
+*.jks
+*.pem
+*.pfx
+.env
