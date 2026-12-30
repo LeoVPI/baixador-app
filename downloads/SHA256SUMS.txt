@@ -1,0 +1,3 @@
+7d98a06d66bd12e4fd2e9aaa4943fad74ede3450eafe87449e13ab0520d38c9f  Baixador-Android-V1.8.1-Teste-Paralelo.apk
+5f284ff7883fb2119584bcd8cc257f1da7c1233df1f26ad6fca8a4bd4a884be8  Baixador-Android-V1.8.1.apk
+6271c66313de5aa012169f15f992737f4c6ea48a42ffb7b3dde1a238baa3b9db  Baixador-Sync-Windows-V1.8.1.zip
